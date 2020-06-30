@@ -1,0 +1,1 @@
+<small>Developed with `♥` by [Alan Berdinelli](https://aeberdinelli.github.io/).</small>
