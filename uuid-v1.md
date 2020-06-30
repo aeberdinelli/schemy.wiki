@@ -9,3 +9,7 @@ const Example = new Schema({
     }
 });
 ```
+
+### Regex
+We validate agains the following regex:
+- `/([a-z0-9]){8}-([a-z0-9]){4}-([a-z0-9]{4})-([a-z0-9]{4})-([a-z0-9]{12})/`
