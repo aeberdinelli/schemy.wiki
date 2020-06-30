@@ -1,5 +1,4 @@
-# String
-String types validates that the value is a string native type. And then checks for the other rules you might have.
+`String` type validates that the value is a string native type. And then checks for the other rules you might have.
 
 ```javascript
 const Schema = require('schemy');
