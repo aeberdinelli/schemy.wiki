@@ -1,3 +1,6 @@
+# Options
+- [Required](https://github.com/aeberdinelli/schemy/wiki/Required)
+
 # Types
 - [String](https://github.com/aeberdinelli/schemy/wiki/String)
 - [Number](https://github.com/aeberdinelli/schemy/wiki/Number)
