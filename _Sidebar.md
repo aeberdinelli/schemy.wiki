@@ -7,7 +7,7 @@
 - [Number](https://github.com/aeberdinelli/schemy/wiki/Number)
 - [Array](https://github.com/aeberdinelli/schemy/wiki/Array)
 
-# Built-in
+# Built-in validations
 - [uuid/v1](https://github.com/aeberdinelli/schemy/wiki/uuid-v1)
 - [uuid/v4](https://github.com/aeberdinelli/schemy/wiki/uuid-v4)
 
