@@ -1,5 +1,6 @@
 # Options
 - [Required](https://github.com/aeberdinelli/schemy/wiki/Required)
+- [Strict](https://github.com/aeberdinelli/schemy/wiki/Strict)
 
 # Types
 - [String](https://github.com/aeberdinelli/schemy/wiki/String)
