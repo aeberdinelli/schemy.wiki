@@ -2,9 +2,9 @@
 It supports date in milliseconds since January 1, 1970, 00:00:00 UTC just like `Date.now()` returns. And of course, string values like `01 Jan 1970 00:00:00 GMT`
 
 ```javascript
-const Schema = require('schemy');
+const Schemy = require('schemy');
 
-const Example = new Schema({
+const Example = new Schemy({
     date: {
         type: Date
     }
