@@ -1,9 +1,9 @@
 `Array` type validates the value is an Array. Then, if you also define the type of the elements, it checks all the elements are the correct type.
 
 ```javascript
-const Schema = require('schemy');
+const Schemy = require('schemy');
 
-const Example = new Schema({
+const Example = new Schemy({
     data: {
         type: []
     }
@@ -14,9 +14,9 @@ const Example = new Schema({
 Will fail if any of the elements inside the array is not a string.
 
 ```javascript
-const Schema = require('schemy');
+const Schemy = require('schemy');
 
-const Example = new Schema({
+const Example = new Schemy({
     data: {
         type: [String]
     }
@@ -27,9 +27,9 @@ const Example = new Schema({
 Will fail if any of the elements inside the array is not a number.
 
 ```javascript
-const Schema = require('schemy');
+const Schemy = require('schemy');
 
-const Example = new Schema({
+const Example = new Schemy({
     data: {
         type: [Number]
     }
