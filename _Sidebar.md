@@ -10,6 +10,8 @@
 # Types
 - [Date](https://github.com/aeberdinelli/schemy/wiki/Dates)
 - [String](https://github.com/aeberdinelli/schemy/wiki/String)
+- [Regex](https://github.com/aeberdinelli/schemy/wiki/String#regex)
+- [Enum](https://github.com/aeberdinelli/schemy/wiki/String#enum)
 - [Number](https://github.com/aeberdinelli/schemy/wiki/Number)
 - [Array](https://github.com/aeberdinelli/schemy/wiki/Array)
 
