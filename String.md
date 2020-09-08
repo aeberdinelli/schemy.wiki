@@ -1,9 +1,9 @@
 `String` type validates that the value is a string native type. And then checks for the other rules you might have.
 
 ```javascript
-const Schema = require('schemy');
+const Schemy = require('schemy');
 
-const Example = new Schema({
+const Example = new Schemy({
     data: {
         type: String
     }
@@ -14,9 +14,9 @@ const Example = new Schema({
 You can use a custom regex to validate with a custom rule.
 
 ```javascript
-const Schema = require('schemy');
+const Schemy = require('schemy');
 
-const Example = new Schema({
+const Example = new Schemy({
     data: {
         type: String,
         // In this example, we validate the value starts with an A followed by 15 characters.
@@ -29,9 +29,9 @@ const Example = new Schema({
 Enums allow you to validate the value using a list of valid options.
 
 ```javascript
-const Schema = require('schemy');
+const Schemy = require('schemy');
 
-const Example = new Schema({
+const Example = new Schemy({
     data: {
         type: String,
         // In this case. "data" will fail unless is value1 or value2
