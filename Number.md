@@ -1,9 +1,9 @@
 `Number` validates the value to be a primitive Number. 
 
 ```javascript
-const Schema = require('schemy');
+const Schemy = require('schemy');
 
-const Example = new Schema({
+const Example = new Schemy({
     data: {
         type: Number
     }
