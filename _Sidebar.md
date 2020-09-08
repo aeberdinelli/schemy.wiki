@@ -1,4 +1,4 @@
-# Validation methods
+# Validate
 - [Sync](https://github.com/aeberdinelli/schemy/wiki/Synchronous-validation)
 - [Async](https://github.com/aeberdinelli/schemy/wiki/Async-validation#async-validation)
 - [Promise](https://github.com/aeberdinelli/schemy/wiki/Async-validation#promisified-version)
