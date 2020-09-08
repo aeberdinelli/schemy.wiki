@@ -3,6 +3,7 @@
 - [Strict](https://github.com/aeberdinelli/schemy/wiki/Strict)
 
 # Types
+- [Date](https://github.com/aeberdinelli/schemy/wiki/Dates)
 - [String](https://github.com/aeberdinelli/schemy/wiki/String)
 - [Number](https://github.com/aeberdinelli/schemy/wiki/Number)
 - [Array](https://github.com/aeberdinelli/schemy/wiki/Array)
