@@ -1,9 +1,4 @@
 Schemy is a extremely simple, lightweight schema validation library.
-
-## What's wrong with the existing alternatives?
-Nothing. Joi is amazing, and if you use MongoDB you can also take advantage of mongoose. 
-However, what if I want a really small, simple and lightweight library that just validates a schema and **nothing else**? To use in, for example, an AWS lambda function.
-
 ## Install
 Install using npm: `npm install --save schemy`.
 
@@ -25,6 +20,16 @@ const data = { title: 12 };
 
 example.validate(data); // false
 example.getValidationErrors(); // [ "Property title is a number, expected string" ]
+
+// If you are within an async function, you can await the validation
+// Keep in mind this will THROW on validation failure
+await Schemy.validate(data, example);
+
+// Or if you prefer, you can use promises
+Schemy
+    .validate(data, example)
+    .then(...)
+    .catch(...);
 ```
 
 ## More documentation
