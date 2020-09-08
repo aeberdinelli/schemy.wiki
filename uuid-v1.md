@@ -1,9 +1,9 @@
 `uuid/v1` validates the value is a String, and matches a regex for a uuid/v1 type id.
 
 ```javascript
-const Schema = require('schemy');
+const Schemy = require('schemy');
 
-const Example = new Schema({
+const Example = new Schemy({
     data: {
         type: 'uuid/v1'
     }
@@ -11,5 +11,5 @@ const Example = new Schema({
 ```
 
 ### Regex
-We validate agains the following regex:
+It validates against this regex internally:
 - `/([a-z0-9]){8}-([a-z0-9]){4}-([a-z0-9]{4})-([a-z0-9]{4})-([a-z0-9]{12})/`
