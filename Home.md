@@ -5,10 +5,10 @@ Install using npm: `npm install --save schemy`.
 ## Usage
 ```javascript
 // First require Schemy
-const Schema = require('schemy');
+const Schemy = require('schemy');
 
 // Then, create the schema 
-const example = new Schema({
+const example = new Schemy({
     title: {
         type: String,
         required: true
@@ -33,12 +33,20 @@ Schemy
 ```
 
 ## More documentation
+#### Validate
+- [Sync](https://github.com/aeberdinelli/schemy/wiki/Synchronous-validation)
+- [Async](https://github.com/aeberdinelli/schemy/wiki/Async-validation#async-validation)
+- [Promise](https://github.com/aeberdinelli/schemy/wiki/Async-validation#promisified-version)
+
 #### Options
 - [Required](https://github.com/aeberdinelli/schemy/wiki/Required)
 - [Strict](https://github.com/aeberdinelli/schemy/wiki/Strict)
 
 #### Types
+- [Date](https://github.com/aeberdinelli/schemy/wiki/Dates)
 - [String](https://github.com/aeberdinelli/schemy/wiki/String)
+- [Regex](https://github.com/aeberdinelli/schemy/wiki/String#regex)
+- [Enum](https://github.com/aeberdinelli/schemy/wiki/String#enum)
 - [Number](https://github.com/aeberdinelli/schemy/wiki/Number)
 - [Array](https://github.com/aeberdinelli/schemy/wiki/Array)
 
