@@ -1,3 +1,7 @@
+# Validation methods
+- [Async](https://github.com/aeberdinelli/schemy/wiki/Async-validation#async-validation)
+- [Promise](https://github.com/aeberdinelli/schemy/wiki/Async-validation#promisified-version)
+
 # Options
 - [Required](https://github.com/aeberdinelli/schemy/wiki/Required)
 - [Strict](https://github.com/aeberdinelli/schemy/wiki/Strict)
