@@ -19,4 +19,8 @@
 - [uuid/v1](https://github.com/aeberdinelli/schemy/wiki/uuid-v1)
 - [uuid/v4](https://github.com/aeberdinelli/schemy/wiki/uuid-v4)
 
+# Instance methods
+- [getValidationErrors](https://github.com/aeberdinelli/schemy/wiki/getValidationErrors)
+- [getBody](https://github.com/aeberdinelli/schemy/wiki/getBody(includeAll-=-false))
+
 <br><br>
