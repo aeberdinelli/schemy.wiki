@@ -8,6 +8,7 @@
 - [Strict](https://github.com/aeberdinelli/schemy/wiki/Strict)
 
 # Types
+- [Schemy](https://github.com/aeberdinelli/schemy/wiki/Schemy)
 - [Date](https://github.com/aeberdinelli/schemy/wiki/Dates)
 - [String](https://github.com/aeberdinelli/schemy/wiki/String)
 - [Regex](https://github.com/aeberdinelli/schemy/wiki/String#regex)
