@@ -1,4 +1,3 @@
-## Async validation
 You can use the static `validate` method which is async:
 
 ```javascript
