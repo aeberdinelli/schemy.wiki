@@ -6,6 +6,8 @@
 # Options
 - [Required](https://github.com/aeberdinelli/schemy/wiki/Required)
 - [Strict](https://github.com/aeberdinelli/schemy/wiki/Strict)
+- [Min](https://github.com/aeberdinelli/schemy/wiki/Min-max-validations)
+- [Max](https://github.com/aeberdinelli/schemy/wiki/Min-max-validations)
 
 # Types
 - [Schemy](https://github.com/aeberdinelli/schemy/wiki/Schemy)
