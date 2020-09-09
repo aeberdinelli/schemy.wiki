@@ -2,8 +2,22 @@
 You can use the static `validate` method which is async:
 
 ```javascript
+// From v1.4.2 you can pass an object directly to validate method:
+const someSchema = {
+    name: {
+        type: String
+    }
+};
+
+const someSchemy = new Schemy({
+    name: {
+        type: String
+    }
+});
+
 async function doStuff() {
-    await Schemy.validate(input, someSchema);
+    await Schemy.validate({name: 'Schemy'}, someSchema); // => true
+    await Schemy.validate({name: 'Schemy'}, someSchemy); // => true
 }
 ```
 
