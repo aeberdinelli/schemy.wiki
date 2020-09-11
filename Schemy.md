@@ -22,3 +22,14 @@ const personSchema = new Schemy({
 // Then validate against the parent schema
 personSchema.validate(input);
 ```
+
+Since version 1.5.0, now you can just define the schema within the parent object:
+```javascript
+const personSchema = new Schemy({
+    name: {
+        firstname: { type: String },
+        lastname: { type: String },
+        required: true
+    }
+});
+```
