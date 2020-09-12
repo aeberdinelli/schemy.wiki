@@ -1,4 +1,4 @@
-Schemy also supports child schemas. It is very simple, instead of using a native type like String or Number, just use the previously declared schema:
+Schemy also supports child schemas. Instead of using a native type like String or Number, just use a previously declared schema:
 
 ```javascript
 const Schemy = require('schemy');
