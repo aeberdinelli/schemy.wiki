@@ -1,4 +1,16 @@
-Schemy also supports child schemas. Instead of using a native type like String or Number, just use a previously declared schema:
+Since version 1.5.0, now you can just define the schema within the parent object:
+
+```javascript
+const personSchema = new Schemy({
+    name: {
+        firstname: { type: String },
+        lastname: { type: String },
+        required: true
+    }
+});
+```
+
+If using an older version, just use a previously declared schema as the type:
 
 ```javascript
 const Schemy = require('schemy');
@@ -21,15 +33,4 @@ const personSchema = new Schemy({
 
 // Then validate against the parent schema
 personSchema.validate(input);
-```
-
-Since version 1.5.0, now you can just define the schema within the parent object:
-```javascript
-const personSchema = new Schemy({
-    name: {
-        firstname: { type: String },
-        lastname: { type: String },
-        required: true
-    }
-});
 ```
