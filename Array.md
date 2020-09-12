@@ -35,3 +35,20 @@ const Example = new Schemy({
     }
 });
 ```
+
+### Array of Schemy
+Will fail if any of the elements fails the schema validation.
+
+```javascript
+const Schemy = require('schemy');
+
+const childSchema = new Schemy({
+    title: {type: String}
+});
+
+const Example = new Schemy({
+    data: {
+        type: [childSchema]
+    }
+});
+```
