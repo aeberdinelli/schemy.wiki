@@ -10,6 +10,21 @@ const personSchema = new Schemy({
 });
 ```
 
+And since version 1.5.3, you can take advantage of the *short* schema declaration:
+
+```javascript
+const personSchema = new Schemy({
+    name: {
+        firstname: String,
+        lastname: String
+    }
+};
+```
+
+**Note:** Keep in mind that using this method, every property will **be required by default**.
+
+***
+
 If using an older version, just use a previously declared schema as the type:
 
 ```javascript
