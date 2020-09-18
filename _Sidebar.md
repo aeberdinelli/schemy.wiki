@@ -1,3 +1,6 @@
+# Plugins
+- [Using plugins](https://github.com/aeberdinelli/schemy/wiki/Using-plugins)
+
 # Validate
 - [Sync](https://github.com/aeberdinelli/schemy/wiki/Synchronous-validation)
 - [Async](https://github.com/aeberdinelli/schemy/wiki/Async-validation#async-validation)
