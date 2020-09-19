@@ -1,5 +1,4 @@
-## Plugin events
-Plugins in Schemy are called with custom events. As a plugin developer, you should write methods for those events and Schemy will call them for you. <br />
+Plugins in Schemy consist in custom events. As a plugin developer, you should write methods for those events and we will call them for you. <br />
 They will have access to the Schemy instance (we send the `this` context to your method). Here's the list of each one of them.
 
 ```javascript
