@@ -1,4 +1,4 @@
-Schemy is a extremely simple, lightweight schema validation library.
+Schemy is a extremely simple, lightweight yet full featured schema validation library.
 ## Install
 Install using npm: `npm install --save schemy`.
 
