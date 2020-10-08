@@ -49,6 +49,7 @@ Schemy
 - [Enum](https://github.com/aeberdinelli/schemy/wiki/String#enum)
 - [Number](https://github.com/aeberdinelli/schemy/wiki/Number)
 - [Array](https://github.com/aeberdinelli/schemy/wiki/Array)
+- [Function](https://github.com/aeberdinelli/schemy/wiki/Function)
 
 #### Built-in validations
 - [uuid/v1](https://github.com/aeberdinelli/schemy/wiki/uuid-v1)
