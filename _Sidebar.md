@@ -21,6 +21,7 @@
 - [Enum](https://github.com/aeberdinelli/schemy/wiki/String#enum)
 - [Number](https://github.com/aeberdinelli/schemy/wiki/Number)
 - [Array](https://github.com/aeberdinelli/schemy/wiki/Array)
+- [Boolean](https://github.com/aeberdinelli/schemy/wiki/Boolean)
 - [Function](https://github.com/aeberdinelli/schemy/wiki/Function)
 
 # Built-in validations
