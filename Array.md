@@ -52,3 +52,16 @@ const Example = new Schemy({
     }
 });
 ```
+
+### Min/max number of elements
+Since 1.9.0, you can set a min and/or max number of elements within an array:
+
+```javascript
+const Example = new Schemy({
+    items: {
+        type: [],
+        min: 1,
+        max: 10
+    }
+});
+```
