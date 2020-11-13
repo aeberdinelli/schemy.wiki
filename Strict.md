@@ -19,3 +19,15 @@ const Example = new Schema({
 // Now, this will validate as correct
 Example.validate({ data: 'something', things: [] });
 ```
+
+You can also include the `strict: false` setting within the schema, but this will remove the posibility of using `strict` for a property of your schema.
+
+```javascript
+const Example = new Schemy({
+    name: String,
+    strict: false
+});
+
+// This will validate as correct too
+Example.validate({ name: 'Alan', middlename: 'Emanuel' });
+```
