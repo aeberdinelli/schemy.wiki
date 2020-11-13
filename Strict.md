@@ -10,9 +10,12 @@ const Example = new Schema({
     data: {
         type: String,
         required: true
-    },
-
+    }
+}, {
     // This defines the schema as not strict
     strict: false
 });
+
+// Now, this will validate as correct
+Example.validate({ data: 'something', things: [] });
 ```
