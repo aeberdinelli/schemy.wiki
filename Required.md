@@ -10,3 +10,13 @@ const Example = new Schema({
     }
 });
 ```
+
+You can also specify your property as required, and validate the type as well in a simplified way:
+
+```javascript
+const Schema = require('schemy');
+
+const Example = new Schema({
+    data: String
+});
+```
