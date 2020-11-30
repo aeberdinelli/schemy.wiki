@@ -41,7 +41,9 @@ Schemy
 #### Options
 - [Required](https://github.com/aeberdinelli/schemy/wiki/Required)
 - [Strict](https://github.com/aeberdinelli/schemy/wiki/Strict)
-
+- [Min](https://github.com/aeberdinelli/schemy/wiki/Min-max-validations)
+- [Max](https://github.com/aeberdinelli/schemy/wiki/Min-max-validations)
+- [Custom](https://github.com/aeberdinelli/schemy/wiki/Custom-validations)
 #### Types
 - [Date](https://github.com/aeberdinelli/schemy/wiki/Dates)
 - [String](https://github.com/aeberdinelli/schemy/wiki/String)
