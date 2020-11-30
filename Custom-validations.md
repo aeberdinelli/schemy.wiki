@@ -38,3 +38,25 @@ const schema = new Schemy({
 schema.validate({name: 'alan'}); // => false
 schema.getValidationErrors(); // => [ 'Name must start with an uppercase letter' ]
 ```
+
+## Validating against other properties
+Schemy will pass other params to your method as well, including the whole body that we are validating and the current schema. This way you can compare against other values of the object.
+
+```javascript
+const schema = new Schemy({
+    min: Number,
+    max: {
+        type: Number, 
+        custom: function(value, body, schema) {
+            if (value < body.min) {
+                return 'Max value must be greater than min value';
+            }
+
+            return true;
+        }
+    }
+});
+
+schema.validate({min: 5, max: 4}); // => false
+schema.getValidationErrors(); // => [ 'Max value must be greater than min value' ]
+```
