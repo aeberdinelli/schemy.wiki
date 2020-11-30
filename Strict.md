@@ -20,7 +20,7 @@ const Example = new Schema({
 Example.validate({ data: 'something', things: [] });
 ```
 ## Defining strict setting within the schema
-You can also include the `strict: false` setting within the schema, but this will remove the posibility of using `strict` for a property of your schema.
+You can also include the `strict: false` setting within the schema, but this will remove the posibility of using the `strict` name for a property of your schema.
 
 ```javascript
 const Example = new Schemy({
