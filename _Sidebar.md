@@ -12,6 +12,7 @@
 - [Strict](https://github.com/aeberdinelli/schemy/wiki/Strict)
 - [Min](https://github.com/aeberdinelli/schemy/wiki/Min-max-validations)
 - [Max](https://github.com/aeberdinelli/schemy/wiki/Min-max-validations)
+- [Custom](https://github.com/aeberdinelli/schemy/wiki/Custom-validations)
 
 # Types
 - [Schemy](https://github.com/aeberdinelli/schemy/wiki/Schemy)
