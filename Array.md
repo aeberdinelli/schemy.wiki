@@ -56,7 +56,7 @@ const Example = new Schemy({
 You can also pass schema objects as array items and schemy will validate them for you:
 ```javascript
 const Example = new Schemy({
-    data: [{title: String}]
+    data: [{ title: String }]
 });
 ```
 
