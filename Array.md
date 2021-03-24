@@ -43,7 +43,7 @@ Will fail if any of the elements fails the schema validation.
 const Schemy = require('schemy');
 
 const childSchema = new Schemy({
-    title: {type: String}
+    title: { type: String }
 });
 
 const Example = new Schemy({
