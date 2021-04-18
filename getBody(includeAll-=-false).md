@@ -13,10 +13,10 @@ const schema = new Schemy({
 
 // This will validate true because we set strict as false in our schema
 schema.validate({
-    title: 'getBody',
+    title: 'some title',
     params: ['things']
 });
 
-schema.getBody(); // => { title: 'getBody' }
-schema.getBody(true); // => { title: 'getBody', params: ['things'] }
+schema.getBody(); // => { title: 'some title' }
+schema.getBody(true); // => { title: 'some title', params: ['things'] }
 ```
