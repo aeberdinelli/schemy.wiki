@@ -8,9 +8,8 @@ const schema = new Schemy({
     title: {
         type: String,
         required: true
-    },
-    strict: false
-});
+    }
+}, {strict: false});
 
 // This will validate true because we set strict as false in our schema
 schema.validate({
