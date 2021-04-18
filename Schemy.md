@@ -21,7 +21,7 @@ const personSchema = new Schemy({
 };
 ```
 
-**Note:** Keep in mind that using this method, every property will **be required by default**.
+**Note:** Keep in mind that using the short format, the property will **be required by default**.
 
 ***
 
