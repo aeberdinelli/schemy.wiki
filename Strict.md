@@ -37,7 +37,10 @@ const Example = new Schema({
     strict: false
 });
 
-const result = Schemy.validate({ data: 'something', things: [] }, Example, true /* this is the includeAll param */);
+const result = await Schemy.validate({ 
+    data: 'something', 
+    things: [] 
+}, Example, true /* this is the includeAll param */);
 ```
 
 **Tip**: Visit the `getBody` method [documentation ↗](https://github.com/aeberdinelli/schemy/wiki/getBody(includeAll-=-false)) for more info
