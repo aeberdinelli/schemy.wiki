@@ -9,14 +9,14 @@ const schema = new Schemy({
         type: String,
         required: true
     }
-}, {strict: false});
+}, { strict: false });
 
 // This will validate true because we set strict as false in our schema
 schema.validate({
     title: 'getBody',
-    params: ['includeAll']
+    params: ['things']
 });
 
 schema.getBody(); // => { title: 'getBody' }
-schema.getBody(true); // => { title: 'getBody', params: ['includeAll'] }
+schema.getBody(true); // => { title: 'getBody', params: ['things'] }
 ```
