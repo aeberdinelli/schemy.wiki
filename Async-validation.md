@@ -15,8 +15,7 @@ const someSchemy = new Schemy({
 });
 
 async function doStuff() {
-    await Schemy.validate({name: 'Schemy'}, someSchema); // => true
-    await Schemy.validate({name: 'Schemy'}, someSchemy); // => true
+    await Schemy.validate({name: 'Schemy'}, someSchema); // => { name: 'Schemy' }
 }
 ```
 
@@ -27,7 +26,9 @@ Of course, schemy supports promise too:
 function doStuff() {
     Schemy
         .validate(input, someSchema)
-        .then(ok => {})
+        .then(validatedBody => {
+            console.log(validatedBody.name);
+        })
         .catch(err => {})
 }
 ```
