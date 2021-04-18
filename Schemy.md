@@ -22,30 +22,3 @@ const personSchema = new Schemy({
 ```
 
 **Note:** Keep in mind that using the short format, the property will **be required by default**.
-
-***
-
-If using an older version, just use a previously declared schema as the type:
-
-```javascript
-const Schemy = require('schemy');
-
-const nameSchema = new Schemy({
-    firstname: {
-        type: String
-    },
-    lastname: {
-        type: String
-    }
-});
-
-const personSchema = new Schemy({
-    name: {
-        type: nameSchema,
-        required: true
-    }
-});
-
-// Then validate against the parent schema
-personSchema.validate(input);
-```
