@@ -20,3 +20,24 @@ const Example = new Schema({
 // Now, this will validate as correct
 Example.validate({ data: 'something', things: [] });
 ```
+
+## Keep in mind
+If you are using async validation to get the body automatically after validating, this will not include the unknown properties by default. You need to change this by passing `true` in the `includeAll` parameter:
+
+```javascript
+const Schema = require('schemy');
+
+const Example = new Schema({
+    data: {
+        type: String,
+        required: true
+    }
+}, {
+    // This defines the schema as not strict
+    strict: false
+});
+
+const result = Schemy.validate({ data: 'something', things: [] }, Example, true /* this is the includeAll param */);
+```
+
+**Tip**: Visit the `getBody` method [documentation ↗](https://github.com/aeberdinelli/schemy/wiki/getBody(includeAll-=-false)) for more info
