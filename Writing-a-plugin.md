@@ -1,11 +1,27 @@
 Plugins in Schemy consist in custom events. As a plugin developer, you should write methods for those events and we will call them for you. <br />
-They will have access to the Schemy instance (we send the `this` context to your method). Here's the list of each one of them.
+They will have access to the Schemy instance (we send the `this` context to your method).
+
+## Calling event handlers
+This is how Schemy internally invokes the event handlers for you.
 
 ```javascript
 // This is an example of Schemy triggering a plugin event
 Schemy.triggerEvent.call(this, 'beforeParse', schema);
 ```
+## Example plugin code
+This is a basic example that outputs `hello world` to the console each time a new schema is created.
 
+```javascript
+const Plugin = {
+    beforeParse() {
+        console.log('Hello world');
+    }
+}
+
+module.exports = Plugin;
+```
+
+## Available events
 ### beforeParse
 This is called before Schemy tries to parse the object received in the constructor. <br />
 You should use it if you want to pre-parse the schema, or update it in any way. You will receive the schema as a parameter in your method:
