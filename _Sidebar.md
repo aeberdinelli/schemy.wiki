@@ -1,6 +1,7 @@
 # Plugins
 - [Using plugins](https://github.com/aeberdinelli/schemy/wiki/Using-plugins)
 - [Writing a plugin](https://github.com/aeberdinelli/schemy/wiki/Writing-a-plugin)
+- [View all plugins](https://github.com/aeberdinelli/schemy/wiki/List-of-plugins)
 
 # Validate
 - [Sync](https://github.com/aeberdinelli/schemy/wiki/Synchronous-validation)
