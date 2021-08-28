@@ -22,6 +22,9 @@ module.exports = Plugin;
 ```
 
 ## Available events
+### pluginsInitialized
+This is called when calling `Schemy.extend` to load plugins into schemy.
+
 ### beforeParse
 This is called before Schemy tries to parse the object received in the constructor. <br />
 You should use it if you want to pre-parse the schema, or update it in any way. You will receive the schema as a parameter in your method:
