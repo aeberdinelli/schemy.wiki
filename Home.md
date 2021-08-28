@@ -2,7 +2,7 @@ Schemy is a extremely simple, lightweight yet full featured schema validation li
 
 ## ⬇ Install 
 `npm install --save schemy`
-
+<br><br>
 ## 🧩 Plugins
 <table>
     <thead>
@@ -22,7 +22,7 @@ Schemy is a extremely simple, lightweight yet full featured schema validation li
         </tr>
     </tbody>
 </table>
-
+<br><br>
 ## 📚 Documentation
 <table>
     <thead>
