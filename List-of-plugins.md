@@ -8,7 +8,6 @@ Adds reference support to schemy using `Schemy.$ref()`.
 
 - [Repository ↗](https://github.com/aeberdinelli/schemy-reference-support)
 - [Download ↗](https://www.npmjs.com/package/schemy-reference-support)
-<br />
 
 #### Child settings
 Allow using settings in child schemas without creating a Schemy instance separately. 
