@@ -1,9 +1,13 @@
 Schemy is a extremely simple, lightweight yet full featured schema validation library.
 
-### ⬇ Install 
-`npm install --save schemy`
+## ⬇ Install 
+Install using `npm` or `yarn`:
 
-### 🧩 Plugins
+- `npm install --save schemy`
+- `yarn add schemy`
+
+## 🧩 Plugins
+Schemy functionality can be extended with plugin. You can check our available plugins or find out how to create your own.
 <table>
     <thead>
         <tr>
@@ -23,7 +27,9 @@ Schemy is a extremely simple, lightweight yet full featured schema validation li
     </tbody>
 </table>
 
-### 📚 Documentation
+## 📚 Documentation
+This is the most update documentation source for Schemy.
+
 <table>
     <thead>
         <tr>
