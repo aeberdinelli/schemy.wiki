@@ -6,6 +6,26 @@ Install using `npm` or `yarn`:
 - `npm install --save schemy`
 - `yarn add schemy`
 
+## 👨🏼‍💻 Usage
+To define the schema just create a new Schemy instance. Check the complete documentation for more info below.
+
+```javascript
+const userSchema = new Schemy({
+    email: { 
+        type: String,
+        required: true 
+    },
+    birthYear: {
+        type: Number,
+        min: 1980,
+        max: 2010
+    },
+    id: {
+        type: String
+    }
+});
+```
+
 ## 🧩 Plugins
 Schemy functionality can be extended with plugin. You can check our available plugins or find out how to create your own.
 <table>
