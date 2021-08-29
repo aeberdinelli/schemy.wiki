@@ -6,11 +6,35 @@ This kind of plugins adds or modifies Schemy features.
 #### Reference support
 Reference properties within the schema using a new method `Schemy.$ref()`. 
 
+```javascript
+new Schemy({
+    maxItems: Number,
+    items: {
+        type: [String],
+        max: Schemy.$ref('maxItems')
+    }
+});
+```
+
 - [Repository ↗](https://github.com/aeberdinelli/schemy-reference-support)
 - [Download ↗](https://www.npmjs.com/package/schemy-reference-support)
 
 #### Child settings
 Allow using settings in child schemas without creating a Schemy instance separately. 
+
+```javascript
+new Schemy({
+    child: {
+        schema: {
+            name: String
+        },
+        settings: {
+            // This will make `child` strict ignoring the parent settings
+            strict: true 
+        }
+    }
+}, { strict: false });
+```
 
 - [Repository ↗](https://github.com/aeberdinelli/schemy-child-settings)
 - [Download ↗](https://www.npmjs.com/package/schemy-child-settings)
