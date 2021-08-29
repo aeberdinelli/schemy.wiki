@@ -8,6 +8,8 @@ Reference properties within the schema using a new method `Schemy.$ref()`.
 
 ```javascript
 new Schemy({
+    password: String,
+    confirm: Schemy.$ref('password'),
     maxItems: Number,
     items: {
         type: [String],
