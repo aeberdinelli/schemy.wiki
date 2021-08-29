@@ -7,7 +7,7 @@ Install using `npm` or `yarn`:
 - `yarn add schemy`
 
 ## 👨🏼‍💻 Usage
-To define the schema just create a new Schemy instance. Check the complete documentation for more info below.
+To define the schema just create a new Schemy instance. Check the documentation for more examples.
 
 ```javascript
 const userSchema = new Schemy({
