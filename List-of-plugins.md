@@ -3,7 +3,7 @@ Here's a full list of plugins with official support
 ## Extensions 
 This kind of plugins adds or modifies Schemy features.
 
-#### Reference support
+### Reference support
 Reference properties within the schema using a new method `Schemy.$ref()`. 
 
 ```javascript
@@ -19,7 +19,7 @@ new Schemy({
 - [Repository ↗](https://github.com/aeberdinelli/schemy-reference-support)
 - [Download ↗](https://www.npmjs.com/package/schemy-reference-support)
 
-#### Child settings
+### Child settings
 Allow using settings in child schemas without creating a Schemy instance separately. 
 
 ```javascript
