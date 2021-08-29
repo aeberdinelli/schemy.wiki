@@ -4,7 +4,7 @@ Here's a full list of plugins with official support
 This kind of plugins adds or modifies Schemy features.
 
 #### Reference support
-Adds reference support to schemy using `Schemy.$ref()`. 
+Reference properties within the schema using a new method `Schemy.$ref()`. 
 
 - [Repository ↗](https://github.com/aeberdinelli/schemy-reference-support)
 - [Download ↗](https://www.npmjs.com/package/schemy-reference-support)
