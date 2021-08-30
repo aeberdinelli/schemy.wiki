@@ -9,7 +9,7 @@ Reference properties within the schema using a new method `Schemy.$ref()`.
 ```javascript
 new Schemy({
     password: String,
-    confirm: Schemy.$ref('password'),
+    confirm: Schemy.$ref('password'), // password and confirm must match
     maxItems: Number,
     items: {
         type: [String],
@@ -31,7 +31,7 @@ new Schemy({
             name: String
         },
         settings: {
-            // This will make `child` strict ignoring the parent settings
+            // This will make `child` property strict ignoring the parent settings
             strict: true 
         }
     }
