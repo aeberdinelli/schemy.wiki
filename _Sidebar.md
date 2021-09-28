@@ -1,3 +1,4 @@
+<br>
 ### Plugins
 - [Using plugins](https://github.com/aeberdinelli/schemy/wiki/Using-plugins)
 - [Writing a plugin](https://github.com/aeberdinelli/schemy/wiki/Writing-a-plugin)
@@ -34,4 +35,4 @@
 - [getValidationErrors](https://github.com/aeberdinelli/schemy/wiki/getValidationErrors)
 - [getBody](https://github.com/aeberdinelli/schemy/wiki/getBody(includeAll-=-false))
 
-<br><br>
+<br>
