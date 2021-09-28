@@ -1,21 +1,21 @@
-# Plugins
+### Plugins
 - [Using plugins](https://github.com/aeberdinelli/schemy/wiki/Using-plugins)
 - [Writing a plugin](https://github.com/aeberdinelli/schemy/wiki/Writing-a-plugin)
 - [View all plugins](https://github.com/aeberdinelli/schemy/wiki/List-of-plugins)
 
-# Validate
+### Validate
 - [Sync](https://github.com/aeberdinelli/schemy/wiki/Synchronous-validation)
 - [Async](https://github.com/aeberdinelli/schemy/wiki/Async-validation#async-validation)
 - [Promise](https://github.com/aeberdinelli/schemy/wiki/Async-validation#promisified-version)
 
-# Options
+### Options
 - [Required](https://github.com/aeberdinelli/schemy/wiki/Required)
 - [Strict](https://github.com/aeberdinelli/schemy/wiki/Strict)
 - [Min](https://github.com/aeberdinelli/schemy/wiki/Min-max-validations)
 - [Max](https://github.com/aeberdinelli/schemy/wiki/Min-max-validations)
 - [Custom](https://github.com/aeberdinelli/schemy/wiki/Custom-validations)
 
-# Types
+### Types
 - [Schemy](https://github.com/aeberdinelli/schemy/wiki/Schemy)
 - [Date](https://github.com/aeberdinelli/schemy/wiki/Dates)
 - [String](https://github.com/aeberdinelli/schemy/wiki/String)
@@ -26,11 +26,11 @@
 - [Boolean](https://github.com/aeberdinelli/schemy/wiki/Boolean)
 - [Function](https://github.com/aeberdinelli/schemy/wiki/Function)
 
-# Built-in validations
+### Built-in validations
 - [uuid/v1](https://github.com/aeberdinelli/schemy/wiki/uuid-v1)
 - [uuid/v4](https://github.com/aeberdinelli/schemy/wiki/uuid-v4)
 
-# Instance methods
+### Instance methods
 - [getValidationErrors](https://github.com/aeberdinelli/schemy/wiki/getValidationErrors)
 - [getBody](https://github.com/aeberdinelli/schemy/wiki/getBody(includeAll-=-false))
 
