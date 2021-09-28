@@ -1,4 +1,5 @@
 <br>
+
 ### Plugins
 - [Using plugins](https://github.com/aeberdinelli/schemy/wiki/Using-plugins)
 - [Writing a plugin](https://github.com/aeberdinelli/schemy/wiki/Writing-a-plugin)
