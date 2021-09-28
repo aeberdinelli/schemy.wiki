@@ -2,7 +2,6 @@
 <div align="center">
     <img src="https://user-images.githubusercontent.com/1413883/134991554-4ff6464e-c297-4367-8191-088f9919a5e1.png" height="60">
 </div>
-<hr>
 
 ### Plugins
 - [Using plugins](https://github.com/aeberdinelli/schemy/wiki/Using-plugins)
