@@ -1,4 +1,4 @@
-You can add custom validations to your schema and they will be executed after all build-in validations in Schemy. Your custom validation method should return true if success, and false if fails. 
+You can add custom validations to your schema and they will be executed after all built-in validations in Schemy. Your custom validation method should return true if success, and false if fails. 
 
 ```javascript
 const Schemy = require('schemy');
