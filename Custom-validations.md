@@ -11,7 +11,7 @@ const schema = new Schemy({
     }
 });
 
-schema.validate({name: 'alan'}); // => false
+schema.validate({ name: 'alan' }); // => false
 schema.getValidationErrors(); // => [ 'Custom validation failed for property name' ]
 ```
 
@@ -35,7 +35,7 @@ const schema = new Schemy({
     }
 });
 
-schema.validate({name: 'alan'}); // => false
+schema.validate({ name: 'alan' }); // => false
 schema.getValidationErrors(); // => [ 'Name must start with an uppercase letter' ]
 ```
 
@@ -57,6 +57,6 @@ const schema = new Schemy({
     }
 });
 
-schema.validate({min: 5, max: 4}); // => false
+schema.validate({ min: 5, max: 4 }); // => false
 schema.getValidationErrors(); // => [ 'Max value must be greater than min value' ]
 ```
