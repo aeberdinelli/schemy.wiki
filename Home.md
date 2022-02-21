@@ -48,7 +48,7 @@ Schemy functionality can be extended with plugin. You can check our available pl
 </table>
 
 ## 📚 Documentation
-This is the most update documentation source for Schemy.
+This is the most up to date documentation source for Schemy.
 
 <table>
     <thead>
