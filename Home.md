@@ -56,7 +56,7 @@ This is the most up to date documentation source for Schemy.
             <th>Validation Methods</th>
             <th>Options</th>
             <th>Supported Types</th>
-            <th>Build-in Validations</th>
+            <th>Built-in Validations</th>
         </tr>
     </thead>
     <tbody>
