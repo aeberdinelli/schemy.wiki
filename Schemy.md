@@ -1,4 +1,6 @@
-Since version 1.5.0, now you can just define the schema within the parent object:
+> Added in **v1.5.0**
+
+You can just define the schema within the parent object:
 
 ```javascript
 const personSchema = new Schemy({
@@ -10,7 +12,9 @@ const personSchema = new Schemy({
 });
 ```
 
-And since version 1.5.3, you can take advantage of the *short* schema declaration:
+> Added in **v1.5.3**
+
+You can also take advantage of the *short* schema declaration:
 
 ```javascript
 const personSchema = new Schemy({
