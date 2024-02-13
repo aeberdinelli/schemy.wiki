@@ -19,6 +19,7 @@
 - [Min](https://github.com/aeberdinelli/schemy/wiki/Min-max-validations)
 - [Max](https://github.com/aeberdinelli/schemy/wiki/Min-max-validations)
 - [Custom](https://github.com/aeberdinelli/schemy/wiki/Custom-validations)
+- [Message](https://github.com/aeberdinelli/schemy/wiki/Message)
 
 ### Types
 - [Schemy](https://github.com/aeberdinelli/schemy/wiki/Schemy)
