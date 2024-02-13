@@ -1,4 +1,5 @@
 Plugins in Schemy consist in custom events. As a plugin developer, you should write methods for those events and we will call them for you. <br />
+
 They will have access to the Schemy instance (we send the `this` context to your method).
 
 ## Quick start
