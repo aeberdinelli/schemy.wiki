@@ -1,5 +1,5 @@
 ## Using a plugin
-Keep in mind, this requires Schemy **v1.6.0 or newer**. <br />
+> Added in **v1.6.0**
 
 * To use a plugin, first you need to install it with npm: `npm install --save <plugin name>`. <br />
 * Then import it in your project, for example here we translate schemy messages with the [spanish plugin](https://github.com/aeberdinelli/schemy-translations-spanish):
