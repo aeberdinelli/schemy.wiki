@@ -1,6 +1,5 @@
-You can add a custom message when the validation fails without the need for a custom validator function.
-
 > Added in v3.3.1
+
 
 ```js
 const schema = new Schemy({
